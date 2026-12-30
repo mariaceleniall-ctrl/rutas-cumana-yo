@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rutas Históricas de Cumaná — Multimedia Interactivo</title>
+  <link rel="stylesheet" href="assets/vendor/leaflet.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-contrast="normal">
+  <a class="skip-link" href="#app">Saltar al contenido principal</a>
+  <canvas id="confetti-canvas"></canvas>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <small>MULTIMEDIA · CÓDIGO: 2304534</small>
+        <strong>Rutas Históricas de Cumaná</strong>
+      </div>
+      <div class="controls" role="group" aria-label="Accesibilidad y audio">
+        <button type="button" id="dec" aria-label="Reducir texto">A-</button>
+        <button type="button" id="inc" aria-label="Aumentar texto">A+</button>
+        <button type="button" id="contrast" aria-pressed="false">Alto contraste</button>
+        <button type="button" id="top-audio" class="btn-ghost">Audio</button>
+        <button type="button" id="top-transcript" class="btn-ghost" aria-expanded="false">Transcripción</button>
+      </div>
+    </div>
+    <div class="topbar-inner topbar-inner--nav">
+      <nav class="nav-pills" id="nav" aria-label="Navegación no lineal de módulos"></nav>
+    </div>
+    <div class="topbar-transcript" id="top-transcript-box" hidden></div>
+  </header>
+
+  <main class="wrap" id="app" tabindex="-1"></main>
+
+  <div class="modal-backdrop" id="result-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-card">
+      <p class="sheet-kicker">Resultados del recorrido</p>
+      <h2 id="modal-title">¡Recorrido completado!</h2>
+      <p class="lead" id="modal-score"></p>
+      <p class="meta" id="modal-closing-text"></p>
+      <div class="modal-actions" id="modal-actions"></div>
+      <details class="modal-credits">
+        <summary>Créditos y licencias fotográficas</summary>
+        <ul id="modal-credits-list"></ul>
+      </details>
+      <div id="modal-audio"></div>
+    </div>
+  </div>
+
+  <script src="assets/vendor/leaflet.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>
